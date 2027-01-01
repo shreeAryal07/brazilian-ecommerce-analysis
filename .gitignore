@@ -1,0 +1,24 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+.venv/
+
+# Data files
+data/raw/
+data/processed/
+*.csv
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
